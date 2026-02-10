@@ -11,9 +11,9 @@ allowing new gateways to be added with minimal effort.
 -   Order management (create, update, list, delete)
 -   Payment processing with business rules
 -   Extensible payment gateway system (Strategy Pattern)
--   Pagination for listing endpoints
+-   Pagination for listing endpoints (orders, payments)
 -   Input validation and meaningful error responses
--   Feature and unit tests for core logic
+-   Feature and unit tests for core logic (paymet test)
 
 ## Tech Stack
 
@@ -28,7 +28,7 @@ allowing new gateways to be added with minimal effort.
 
 ### Clone the repository
 
-git clone `<repository-url>`{=html} 
+git clone `<repository-url>`{=html} (https://github.com/VanceeBassem/order-management-api.git)
 cd order-management-api
 
 ### Install dependencies
@@ -119,6 +119,8 @@ PAYPAL_API_KEY=your_key
 -   Endpoints grouped by Authentication, Orders, Payments
 -   Includes success and error examples
 -   Collection can be imported directly
+
+Note: After login the token will be saved directly to the global token by a script code for the Authentication
 
 ## Testing
 
